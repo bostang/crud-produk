@@ -54,3 +54,7 @@ Pastikan lingkungan Anda memenuhi persyaratan berikut:
     ```url
     http://localhost/crud-produk/
     ```
+
+## Dokumentasi
+
+Penjelasan teknis tentang aplikasi ini (model arsitektur MVC) dapat dibaca pada `MVC.md`
